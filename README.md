@@ -52,8 +52,7 @@ LEAP is distributed under the terms of the MIT license. All new contributions mu
 See [LICENSE](LICENSE) for more details.  
 SPDX-License-Identifier: MIT  
 LLNL-CODE-848657  
-
-Please cite our work by referencing this github page and citing our [article](https://arxiv.org/abs/2307.05801):
+[article](https://arxiv.org/abs/2307.05801):
 
 Hyojin Kim and Kyle Champley, "Differentiable Forward Projector for X-ray Computed Tomography”, ICML, 2023
 
