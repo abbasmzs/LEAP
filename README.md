@@ -43,10 +43,7 @@ If you are interested in requesting a new feature in LEAP, please make a post in
 
 ## Authors
 Kyle Champley (champley@gmail.com)
-
 Hyojin Kim (hkim@llnl.gov)   
-
-
 ## License
 LEAP is distributed under the terms of the MIT license. All new contributions must be made under this license. See LICENSE in this directory for the terms of the license.
 See [LICENSE](LICENSE) for more details.  
@@ -55,7 +52,6 @@ LLNL-CODE-848657
 [article](https://arxiv.org/abs/2307.05801):
 
 Hyojin Kim and Kyle Champley, "Differentiable Forward Projector for X-ray Computed Tomography”, ICML, 2023
-
 
 If you use RDLS, azimuthalFilter, or histogramSparsity, please cite the following paper:
 
